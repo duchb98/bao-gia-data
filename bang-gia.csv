@@ -92,8 +92,8 @@ ASUS ROG,ASUS ROG Zephyrus Duo,Asus ROG Zephyrus Duo GX651AX-SR050WS (Ultra 9 38
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo Yoga Slim 7,Lenovo Yoga Slim 7 14IPH11 83QM0075VN (Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14inch WUXGA OLED | Win 11 | Office | Xám),37400000,36
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo Yoga Slim 7,Lenovo Yoga Slim 7 14IPH11 83QM002EVN (Ultra 7 355 | 32GB | 1TB | Intel Graphics | 14inch WUXGA OLED | Win 11 | Office | Trắng kem),48900000,36
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo Yoga Slim 7,Lenovo Yoga Slim 7 14IPH11 83QM002FVN (Ultra 7 355 | 32GB | 1TB | Intel Graphics | 14inch WUXGA OLED | Win 11 | Office | Xám),48900000,36
-"Lenovo IdeaPad, ThinkBook & Yoga",Lenovo IdeaPad 5 2in1,Lenovo IdeaPad 5 2in1 14IPH11 83UG005SVN (Ultra 5 322 | 16GB | 512GB | Intel Graphics | 14inch WUXGA | Cảm ứng | Bút cảm ứng | Win 11 | Office | Xám),34300000,24
-"Lenovo IdeaPad, ThinkBook & Yoga",Lenovo IdeaPad 5 2in1,Lenovo IdeaPad 5 2in1 14IPH11 83UG005RVN (Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14inch WUXGA | Cảm ứng | Bút cảm ứng | Win 11 | Office | Xám),38800000,24
+"Lenovo IdeaPad, ThinkBook & Yoga",Lenovo IdeaPad 5 2in1,Lenovo IdeaPad 5 2in1 14IPH11 83UG005SVN (Ultra 5 322 | 16GB | 512GB | Intel Graphics | 14inch WUXGA | Cảm ứng | Bút cảm ứng | Win 11 | Office | Xám),33800000,24
+"Lenovo IdeaPad, ThinkBook & Yoga",Lenovo IdeaPad 5 2in1,Lenovo IdeaPad 5 2in1 14IPH11 83UG005RVN (Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14inch WUXGA | Cảm ứng | Bút cảm ứng | Win 11 | Office | Xám),38300000,24
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo ThinkBook 14 G9 IRL,Lenovo Thinkbook 14 G9 IRL 21UY008QVA (Core 7 240H | 16GB | 1TB | Intel Graphics | 14inch WUXGA | No OS | Xám),36100000,24
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo Yoga 7 2in1,Lenovo Yoga 7 2in1 14IPH11 83TC002KVN (Ultra 5 322 | 16GB | 512GB | Intel Graphics | 14inch WUXGA OLED | Cảm ứng | Bút cảm ứng | Win 11 | Office | Seashell),39600000,36
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo Yoga 7 2in1,Lenovo Yoga 7 2in1 14IPH11 83TC002LVN (Ultra 5 322 | 16GB | 512GB | Intel Graphics | 14inch WUXGA OLED | Cảm ứng | Bút cảm ứng | Win 11 | Office | Xám),39600000,36
@@ -130,8 +130,8 @@ Acer,Acer Nitro ANV16,Acer Gaming Nitro ProPanel ANV16-I12-72G0 NH.U8QSV.002 (Co
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-42-R0QM NH.QUDSV.001 (Ryzen 5 7640HS | 16GB | 512GB | RTX 3050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),27800000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-50RB NH.QUASV.002 (Core 5 210H | 16GB | 512GB | RTX 4050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),29800000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-42-R5EF NH.QUCSV.002 (Ryzen 5 7640HS | 16GB | 512GB | RTX 4050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),31800000,24
+Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-556L NH.QZ9SV.006 (Core 5 210H | 16GB | 512GB | RTX 5050 8GB | 15.6 inch FHD 180Hz | Win 11 | Đen),33200000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-42-R9EH NH.U2ZSV.001 (Ryzen 7-7445HS | 16GB | 512GB | RTX 4050 | 15.6 inch FHD 180Hz | Win 11 | Đen),33500000,24
-Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-556L NH.QZ9SV.006 (Core 5 210H | 16GB | 512GB | RTX 5050 8GB | 15.6 inch FHD 180Hz | Win 11 | Đen),34200000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-78MD NH.QZ9SV.007 (Core 7 240H | 16GB | 512GB | RTX 5050 8GB | 15.6 inch FHD 180Hz | Win 11 | Đen),37300000,24
 MSI,MSI Cyborg 15 Max,MSI Cyborg 15 Max C13WE-422VN (Core i7-13620H | 16GB | 512GB | RTX 5050 | 15.6 inch FHD 144Hz | Win11 | Đen),36390000,24
 MSI,MSI Cyborg 15 Max,MSI Cyborg 15 Max C13WF-421VN (Core i7-13620H | 16GB | 512GB | RTX 5060 | 15.6 inch FHD 144Hz | Win11 | Đen),38190000,24
@@ -143,7 +143,6 @@ MSI,MSI Crosshair A16 HX MLG Edition,MSI Crosshair A16 HX MLG Edition E8WGK-093V
 Gigabyte,Gigabyte Eagle GL6J,Gigabyte EAGLE GL6J EAGLE-9LJR2VNF93SH (Ryzen 5 7533HS | 16GB | 512GB | RTX 3050 6GB | 16inch FHD+ 165Hz | Win 11 | Đen),26500000,24
 Gigabyte,Gigabyte Eagle GL6J,Gigabyte EAGLE GL6J EAGLE-9MJR2VNF93SH (Ryzen 5 7533HS | 16GB | 512GB | RTX 4050 6GB | 16inch FHD+ 165Hz | Win 11 | Đen),29000000,24
 Dell,Dell Pro Essential,Dell Pro Essential PV15250 (Core 3-100U | 8GB | 512GB SSD | 15.6inch FHD 120Hz | Intel Graphics | Dos/Ubuntu | Đen),13400000,12
-Dell,Dell Pro Essential,Dell Pro 14 Essential PV14250 PV14250-150U-161TBW (Core 7 150U | 16GB | 1TB | Intel Graphics | 14 inch FHD+ | Win 11 | Bạc),Liên hệ,12
 Dell,Dell XPS 13,Dell XPS 13 DX13260 (Core 5 320 | 8GB | 512GB | Intel graphics | 13.4inch 2.5K | Cảm ứng | Win 11 | Xanh),26000000,12
 Dell,Dell XPS 13,Dell XPS 13 DX13260-5960SKY-PUS (Core 5 320 | 16GB | 512GB | Intel graphics | 13.4inch 2.5K | Cảm ứng | Win 11 | Xanh),Liên hệ,12
 Dell,Dell DC15250,Dell DC15250-5434BLK (Core i5-1334U | 8GB | 512GB SSD | Intel UHD Graphics | 15.6 inch FHD | Cảm ứng | Win 11 | Đen),Liên hệ,12
