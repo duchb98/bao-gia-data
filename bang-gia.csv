@@ -1,5 +1,6 @@
 Hãng,Dòng máy,Tên sản phẩm,Giá (VNĐ),Bảo hành (tháng)
 ASUS ExpertBook,ASUS ExpertBook P1,ASUS ExpertBook P1 P1403CVAY-308D4256-50W (Core 3 100U | 8GB | 256GB | Intel Graphics | 14inch FHD | Win 11 | Xám),14000000,24
+ASUS ExpertBook,ASUS ExpertBook P1,ASUS ExpertBook P1 P1503CVAY-308D4256-50W (Core 3 100U | 8GB | 256GB | Intel UHD Graphics | 15.6inch FHD | Win 11 | Xám),14000000,24
 ASUS ExpertBook,ASUS ExpertBook P1,ASUS ExpertBook P1 P1503CVAY-508D4-50W (Core 5 210H | 8GB | 512GB | Intel Graphics | 15.6inch FHD | Win 11 | Xám),18400000,24
 ASUS ExpertBook,ASUS ExpertBook P1,ASUS ExpertBook P1 P1403CVAY-508D4-50W (Core 5 210H | 8GB | 512GB | Intel Graphics | 14inch FHD | Win 11 | Xám),18400000,24
 ASUS ExpertBook,ASUS ExpertBook P1,ASUS ExpertBook P1 P1503CVAY-516D4-50W (Core 5 210H | 16GB | 512GB | Intel Graphics | 15.6inch FHD | Win 11 | Xám),21000000,24
@@ -57,26 +58,23 @@ ASUS Zenbook & ProArt,ASUS Zenbook 14,ASUS Zenbook 14 UX3405CA-ST630W (Ultra 7 2
 ASUS Zenbook & ProArt,ASUS Zenbook 14,ASUS Zenbook 14 UX3480KA-U1078W (Ryzen AI 7 345 | 24GB | 512GB | AMD Radeon Graphics | 14 inch WUXGA OLED | Win11 | Xanh),35500000,24
 ASUS Zenbook & ProArt,ASUS Zenbook 14,ASUS Zenbook 14 UX3405CA-ST1531W (Ultra 9 285H | 16GB | 512GB | Intel Arc Graphics | 14.0inch 3K OLED | Win 11 | Xanh),36700000,24
 ASUS Zenbook & ProArt,ASUS Zenbook S 14,ASUS Zenbook S 14 UX5406AA-SU348W (Ultra 9 386H | 16GB | 512GB | Intel Graphics | 14 inch 3K OLED 120Hz | Win 11 | Trắng),43800000,24
-ASUS Zenbook & ProArt,ASUS Zenbook S 14,ASUS Zenbook S 14 UX5406AA-SU415W (Ultra 9 386H | 32GB | 512GB | Intel Graphics | 14 inch 3K OLED 120Hz | Win 11 | Trắng),52400000,24
 ASUS Zenbook & ProArt,ASUS Zenbook A16,ASUS Zenbook A16 UX3607OA-SQ137WS (Snapdragon X2 Elite Extreme X2E-94-100 | 24GB | 512GB | Qualcomm Adreno GPU | 16inch 3K OLED 120Hz | Win 11 | Office | Be),46400000,24
 ASUS Zenbook & ProArt,ASUS Zenbook A14,ASUS Zenbook A14 UX3407NA-QD254W (Snapdragon X2 Elite X2E-88-100 | 32GB | 1TB | Qualcomm Adreno GPU | 14inch WUXGA OLED | Win 11 | Xám),51100000,24
 ASUS Zenbook & ProArt,ASUS ProArt PX13,ASUS ProArt PX13 HN7306EA-LX050W (Ryzen AI Max+ 395 | 32GB | 1TB | Radeon 8060S Graphics | 13.3 inch 3K OLED | Cảm ứng | Win 11 | Đen),66200000,24
 ASUS Zenbook & ProArt,ASUS Zenbook Duo,Asus Zenbook Duo UX8407AA-SN439WS (Ultra X7 358H | 32GB | 512GB | Intel Arc Graphics | 14 inch 3K OLED 144Hz | Cảm ứng | Win 11 | Office | Xám),74200000,24
 ASUS Zenbook & ProArt,ASUS ProArt P16,ASUS ProArt P16 H7606WP-SR335W (Ryzen AI 9 HX 370 | 64GB | 2TB | RTX 5070 8GB | 16.0 inch 4K OLED | Cảm ứng | Win 11 | Đen),107800000,24
 ASUS Zenbook & ProArt,ASUS Zenbook S16,ASUS Zenbook S16 UM5606KA-RK127WS (Ryzen AI 7 350 | 24GB | 1TB | AMD Radeon Graphics | 16 inch 3K OLED | Win 11 | Office | Trắng),Liên hệ,24
+ASUS Zenbook & ProArt,ASUS Zenbook S16,ASUS Zenbook S16 UM5606GA-SS441W (Ryzen AI 9 465 | 16GB | 512GB | AMD Radeon Graphics | 16 inch 3K OLED | Win 11 | Trắng),Liên hệ,24
 ASUS ROG,ASUS ROG Strix G16,ASUS ROG Strix G16 G614PH-RV176W (Ryzen 9-8940HX | 16GB | 512GB | RTX 5050 8GB | 16.0 inch FHD+ 165Hz | Win 11 | Xám),44800000,24
 ASUS ROG,ASUS ROG Strix G16,ASUS ROG Strix G16 G614PH-TS118W (Ryzen 9-8940HX | 16GB | 512GB | RTX 5050 8GB | 16.0 inch WQXGA 300Hz | Win 11 | Xám),46200000,24
 ASUS ROG,ASUS ROG Strix G16,ASUS ROG Strix G16 G614PM-TS147W (Ryzen 9-8940HX | 16GB | 512GB | RTX 5060 8GB | 16.0 inch WQXGA 300Hz | Win 11 | Xám),50900000,24
 ASUS ROG,ASUS ROG Strix G16,ASUS ROG Strix G16 G614PP-TS112W (Ryzen 9-8940HX | 16GB | 512GB | RTX 5070 8GB | 16.0 inch WQXGA 300Hz | Win 11 | Xám),55500000,24
 ASUS ROG,ASUS ROG Strix G16,ASUS ROG Strix G16 G614PR-TS103W (Ryzen 9-8940HX | 16GB | 512GB | RTX 5070 Ti 12GB | 16.0 inch WQXGA 300Hz | Win 11 | Xám),64600000,24
-ASUS ROG,ASUS ROG Zephyrus G14,ASUS ROG Zephyrus G14 GA403GM-SY201W (Ryzen AI 9 465 | 32GB | 512GB | RTX 5060 8GB | 14.0 inch 3K OLED 120Hz | Win 11 | Xám),67200000,24
-ASUS ROG,ASUS ROG Zephyrus G14,ASUS ROG Zephyrus G14 GU405AR-SY016W (Ultra 9 386H | 32GB | 1TB | RTX 5070 Ti 12GB | 14.0 inch 3K OLED 120Hz | Win 11 | Xám),87000000,24
-ASUS ROG,ASUS ROG Zephyrus G14,ASUS ROG Zephyrus G14 GU405AW-SY029W (Ultra 9 386H | 32GB | 1TB | RTX 5080 16GB | 14.0 inch 3K OLED 120Hz | Win 11 | Xám),107600000,24
 ASUS ROG,ASUS ROG Zephyrus G16,ASUS ROG Zephyrus G16 GU605CP-QR141W (Ultra 7 255H | 32GB | 512GB | RTX 5070 8GB | 16.0 inch WQXGA OLED 240Hz | Win 11 | Xám | Sạc nhanh),75300000,24
 ASUS ROG,ASUS ROG Zephyrus G16,Asus ROG Zephyrus G16 GU606AR-TB027W (Ultra 9 386H | 32GB | 1TB | RTX 5070 Ti 12GB | 16inch WQXGA OLED 240Hz | Win 11 | Xám),89700000,24
 ASUS ROG,ASUS ROG Zephyrus G16,Asus ROG Zephyrus G16 GU606AW-TB121W (Ultra 9 386H | 32GB | 1TB | RTX 5080 16GB | 16inch WQXGA OLED 240Hz | Win 11 | Office | Xám | Sạc nhanh),112100000,24
 ASUS ROG,ASUS ROG Flow Z13,ASUS ROG Flow Z13 GZ302EA-RU232WS (Ryzen AI MAX+ 395 | 64GB | 1TB | AMD Radeon Graphics | 13.4inch 2.5K 180Hz | Win 11 | Đen),101300000,24
-ASUS ROG,ASUS ROG Strix SCAR 18,ASUS ROG Strix SCAR 18 G835LWG-TQ383W (Ultra 9 290HX Plus | 32GB | 2TB | RTX 5080 16GB | 18 inch WQUXGA MiniLED 240Hz | Win 11 | Đen),125500000,24
+ASUS ROG,ASUS ROG Zephyrus G14,ASUS ROG Zephyrus G14 GU405AW-SY029W (Ultra 9 386H | 32GB | 1TB | RTX 5080 16GB | 14.0 inch 3K OLED 120Hz | Win 11 | Xám),107600000,24
 ASUS ROG,ASUS ROG Zephyrus Duo,Asus ROG Zephyrus Duo GX651AX-SR050WS (Ultra 9 386H | 64GB | 2TB | RTX 5090 24GB | 16inch 3K OLED 120Hz | Cảm ứng | Bút cảm ứng | Win 11 | Office | Xám),179300000,24
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo IdeaPad Slim 3,Lenovo IdeaPad Slim 3 16IWC11 83RS002KVN (Core 5 320 | 8GB | 512GB | Intel Graphics | 16inch WUXGA | Win 11 | Xám),17500000,24
 "Lenovo IdeaPad, ThinkBook & Yoga",Lenovo IdeaPad Slim 3,Lenovo IdeaPad Slim 3 15Q8X10 83N3002PVN (Snapdragon X X1-26-100 | 16GB | 512GB | Qualcomm Adreno | 15.3 inch WUXGA | Win 11 | Office | Xám),21000000,24
@@ -124,14 +122,14 @@ Lenovo ThinkPad,Lenovo ThinkPad X9-15 Gen 1,Lenovo ThinkPad X9-15 Gen 1 21Q60050
 Lenovo ThinkPad,Lenovo ThinkPad T14s Gen 6,Lenovo ThinkPad T14s Gen 6 21QX00LFVN (Ultra 7 258V | 32GB | 512GB | Intel Arc Graphics 140V | 14.0inch WUXGA | Win 11 Pro | Đen),51700000,36
 Lenovo ThinkPad,Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition,Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition 21V7005GVN (Ultra 7 356H | 32GB | 512GB | Intel Graphics | 14.0inch WUXGA | Cảm ứng | Win 11 Pro | Đen),74000000,36
 Lenovo ThinkPad,Lenovo ThinkPad X1 Carbon Gen 13,Lenovo ThinkPad X1 Carbon Gen 13 21NS010CVN (Ultra 7 258V | 32GB | 1TB | Intel Arc Graphics 140V | 14.0inch 2.8K OLED | Win 11 Pro | Đen),Liên hệ,36
-Acer,Acer Aspire 7,Acer Gaming Aspire 7 A715-59G-59RD NH.DXUSV.001 (Core 5 210H | 16GB | 512GB | RTX 3050 4GB | 15.6 inch FHD 144Hz | Win 11 | Đen),21500000,24
-Acer,Acer Nitro ANV16,Acer Gaming Nitro ProPanel ANV16-I12-53VH NH.U8QSV.001 (Core 5 205H | 16GB | 512GB | RTX 3050 4GB | 16inch WUXGA 165Hz | Win 11 | Xám),24900000,24
+Acer,Acer Aspire 7,Acer Gaming Aspire 7 A715-59G-59RD NH.DXUSV.001 (Core 5 210H | 16GB | 512GB | RTX 3050 4GB | 15.6 inch FHD 144Hz | Win 11 | Đen),23700000,24
+Acer,Acer Nitro ANV16,Acer Gaming Nitro ProPanel ANV16-I12-53VH NH.U8QSV.001 (Core 5 205H | 16GB | 512GB | RTX 3050 4GB | 16inch WUXGA 165Hz | Win 11 | Xám),26600000,24
 Acer,Acer Nitro ANV16,Acer Gaming Nitro ProPanel ANV16-I12-72G0 NH.U8QSV.002 (Core 7 230H | 16GB | 512GB | RTX 3050 4GB | 16inch WUXGA 165Hz | Win 11 | Xám),30000000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-42-R0QM NH.QUDSV.001 (Ryzen 5 7640HS | 16GB | 512GB | RTX 3050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),27800000,24
-Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-50RB NH.QUASV.002 (Core 5 210H | 16GB | 512GB | RTX 4050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),29800000,24
+Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-50RB NH.QUASV.002 (Core 5 210H | 16GB | 512GB | RTX 4050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),31100000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-42-R5EF NH.QUCSV.002 (Ryzen 5 7640HS | 16GB | 512GB | RTX 4050 6GB | 15.6 inch FHD 180Hz | Win 11 | Đen),31800000,24
-Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-556L NH.QZ9SV.006 (Core 5 210H | 16GB | 512GB | RTX 5050 8GB | 15.6 inch FHD 180Hz | Win 11 | Đen),33200000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-42-R9EH NH.U2ZSV.001 (Ryzen 7-7445HS | 16GB | 512GB | RTX 4050 | 15.6 inch FHD 180Hz | Win 11 | Đen),33500000,24
+Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-556L NH.QZ9SV.006 (Core 5 210H | 16GB | 512GB | RTX 5050 8GB | 15.6 inch FHD 180Hz | Win 11 | Đen),35500000,24
 Acer,Acer Nitro ANV15,Acer Gaming Nitro ProPanel ANV15-52-78MD NH.QZ9SV.007 (Core 7 240H | 16GB | 512GB | RTX 5050 8GB | 15.6 inch FHD 180Hz | Win 11 | Đen),37300000,24
 MSI,MSI Cyborg 15 Max,MSI Cyborg 15 Max C13WE-422VN (Core i7-13620H | 16GB | 512GB | RTX 5050 | 15.6 inch FHD 144Hz | Win11 | Đen),36390000,24
 MSI,MSI Cyborg 15 Max,MSI Cyborg 15 Max C13WF-421VN (Core i7-13620H | 16GB | 512GB | RTX 5060 | 15.6 inch FHD 144Hz | Win11 | Đen),38190000,24
@@ -145,8 +143,6 @@ Gigabyte,Gigabyte Eagle GL6J,Gigabyte EAGLE GL6J EAGLE-9MJR2VNF93SH (Ryzen 5 753
 Dell,Dell Pro Essential,Dell Pro Essential PV15250 (Core 3-100U | 8GB | 512GB SSD | 15.6inch FHD 120Hz | Intel Graphics | Dos/Ubuntu | Đen),13400000,12
 Dell,Dell XPS 13,Dell XPS 13 DX13260 (Core 5 320 | 8GB | 512GB | Intel graphics | 13.4inch 2.5K | Cảm ứng | Win 11 | Xanh),26000000,12
 Dell,Dell XPS 13,Dell XPS 13 DX13260-5960SKY-PUS (Core 5 320 | 16GB | 512GB | Intel graphics | 13.4inch 2.5K | Cảm ứng | Win 11 | Xanh),Liên hệ,12
-Dell,Dell DC15250,Dell DC15250-5434BLK (Core i5-1334U | 8GB | 512GB SSD | Intel UHD Graphics | 15.6 inch FHD | Cảm ứng | Win 11 | Đen),Liên hệ,12
-Dell,Dell Pro Max 16,Dell Pro Max 16 MC16250 (Ultra 7 265H vPro | 32GB | 1TB | RTX PRO 1000 8GB | 16 inch FHD+ | Ubuntu),Liên hệ,12
 HP,HP OmniBook 5,HP OmniBook 5 16-ag1066AU BZ7S9PA (Ryzen AI 7 350 | 16GB | 512GB | AMD Radeon 860M | 16 inch WUXGA | Cảm ứng | Win 11 | Office | Bạc),25700000,12
 Apple,Mac mini M4,Mac mini M4 2024 10CPU 10GPU 16GB 256GB MU9D3SA/A - Chính hãng Apple Việt Nam,21100000,12
 Apple,Mac mini M4,Mac mini M4 2024 10CPU 10GPU 16GB 512GB MU9E3SA/A - Chính hãng Apple Việt Nam,26500000,12
